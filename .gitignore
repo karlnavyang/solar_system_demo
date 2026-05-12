@@ -1,0 +1,11 @@
+node_modules/
+dist/
+logs/
+.chrome-profile*/
+
+59-earth/
+realistic_earth_model/
+
+*.log
+sun-dom*.txt
+solar-system-*.png
